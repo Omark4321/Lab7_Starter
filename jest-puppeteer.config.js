@@ -1,6 +1,7 @@
 module.exports = {
   launch: {
-    headless: false,
-    slowMo: 25
+    headless: 'new',
+    slowMo: 25,
+    args: ['--no-sandbox', '--disable-setuid-sandbox']
   }
 }
